@@ -1,0 +1,68 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "cmake_nop_clang_alloclist",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "alloc_examples::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-alloc_examples-debug-b7365b4d63aaf5fbf494.json",
+					"name" : "alloc_examples",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "cmake_nop_clang_alloclist::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cmake_nop_clang_alloclist-debug-2a97e990dd73178172d2.json",
+					"name" : "cmake_nop_clang_alloclist",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/cmfdez/Desktop/cpp_app/cmake_nop_clang_alloclist/cmake_nop_clang_alloclist/out/build/x64-Debug (default)",
+		"source" : "C:/Users/cmfdez/Desktop/cpp_app/cmake_nop_clang_alloclist/cmake_nop_clang_alloclist"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 1
+	}
+}
