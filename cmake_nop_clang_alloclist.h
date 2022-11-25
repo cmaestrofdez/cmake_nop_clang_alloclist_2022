@@ -3,6 +3,7 @@
 
 #pragma once
 #include "allocs_examples.h"
+#include "static_allocator.h"
 #include <type_traits>
 #include <cstddef>
 #include <iostream>

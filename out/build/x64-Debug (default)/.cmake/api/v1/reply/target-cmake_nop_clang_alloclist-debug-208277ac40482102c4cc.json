@@ -30,7 +30,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 18,
+				"line" : 19,
 				"parent" : 0
 			},
 			{
@@ -42,7 +42,7 @@
 			{
 				"command" : 2,
 				"file" : 1,
-				"line" : 19,
+				"line" : 20,
 				"parent" : 0
 			}
 		]
@@ -118,7 +118,8 @@
 			"name" : "Header Files",
 			"sourceIndexes" : 
 			[
-				1
+				1,
+				2
 			]
 		}
 	],
@@ -133,6 +134,11 @@
 		{
 			"backtrace" : 2,
 			"path" : "cmake_nop_clang_alloclist.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 2,
+			"path" : "static_allocator.h",
 			"sourceGroupIndex" : 1
 		}
 	],

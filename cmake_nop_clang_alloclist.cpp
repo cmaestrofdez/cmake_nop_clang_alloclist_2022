@@ -6,8 +6,11 @@
 
 int main()
 {
-	memory::main_small_list();
-
-	std::cout << "Hello CMake." << std:: endl;
+	memory::TEST_align_allocator();
+//	memory::main_small_list();
+	// memory::TEST_allocator_static_fixed_size();
+// 	using DataStorage1024 = memory::DataStorage<std::byte, 1024>;
+	/*static_allocator static_alloc(DataStorage1024());*/
+	 
 	return 0;
 }
