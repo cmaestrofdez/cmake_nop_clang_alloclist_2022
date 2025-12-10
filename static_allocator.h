@@ -1,3 +1,19 @@
+// Copyright (C) 2025 cmfdez
+// 
+// This file is part of cmake_nop_clang_alloclist_2022.
+// 
+// cmake_nop_clang_alloclist_2022 is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+// 
+// cmake_nop_clang_alloclist_2022 is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+// 
+// You should have received a copy of the GNU General Public License
+// along with cmake_nop_clang_alloclist_2022.  If not, see <https://www.gnu.org/licenses/>.
 #include <cstdint>
 #include <vector>
 #include <memory>
@@ -154,8 +170,8 @@ namespace memory {
 	/*
 	usa memory::DataStorage<T, N, B> para obtener memroia de la stack.
 	la mantiene durante la vida  de PU.
-	cada vez que se pide memoria en bytes usando el allocate()  se añade la memoria
-	pedida al la stack. los nodos/bloques almacenados por la stack son de tamaño variable.
+	cada vez que se pide memoria en bytes usando el allocate()  se aï¿½ade la memoria
+	pedida al la stack. los nodos/bloques almacenados por la stack son de tamaï¿½o variable.
 	la deallocation no se produce. la memoria es gestionada en la clase
 	*/
 	
@@ -174,8 +190,8 @@ namespace memory {
 		
 		}
 		~static_allocator() {}
-		// usa una stack de nodos no fijos. de tamaño no fijo
-		// usa size tomando un nodo de tammaño variable size
+		// usa una stack de nodos no fijos. de tamaï¿½o no fijo
+		// usa size tomando un nodo de tammaï¿½o variable size
 		void*  allocate_node(std::size_t size, const std::size_t alignment= memory::align::cache_line){
 			
 			if (alignment == memory::align::cache_line) {
@@ -233,7 +249,7 @@ namespace memory {
 		static std::size_t  capacity_rest(allocator_type& allocate)noexcept {
 			return allocate.capacity_rest();
 		}
-		/*tengo que añadir mas cosas... necesito saber si hay un
+		/*tengo que aï¿½adir mas cosas... necesito saber si hay un
 			size max
 			lo que le resta para  estar exhausted.
 			el alineamiento*/
@@ -333,7 +349,7 @@ namespace memory {
 		static std::size_t  capacity_rest(allocator_type& allocate)noexcept {
 			return allocate.capacity_rest();
 		}
-		/*tengo que añadir mas cosas... necesito saber si hay un
+		/*tengo que aï¿½adir mas cosas... necesito saber si hay un
 			size max
 			lo que le resta para  estar exhausted.
 			el alineamiento*/
@@ -690,7 +706,7 @@ namespace memory {
 		if (0) { // this a std wrapper  align_allocator  + HeapAllocator
 			 
 			HeapAllocator<std::byte> heap;
-			/*tengo que probar pero tengo que añadir los tiny_allocator_traits<HeapAllocator<std::byte> >  a ver que tal funcionan*/
+			/*tengo que probar pero tengo que aï¿½adir los tiny_allocator_traits<HeapAllocator<std::byte> >  a ver que tal funcionan*/
 			align_allocator<HeapAllocator<std::byte>> allocalign(4);
 			void*ptr = allocalign.allocate_node(4, 4);
 			 allocalign.deallocate_node(ptr, 4);

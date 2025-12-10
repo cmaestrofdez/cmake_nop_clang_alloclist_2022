@@ -1,9 +1,0 @@
-# ninja log v5
-2	3560	691105479	CMakeFiles/cmake_nop_clang_alloclist.dir/cmake_nop_clang_alloclist.cpp.obj	293a3e3cb86cfc01
-3568	5037	691105480	cmake_nop_clang_alloclist.exe	64b1c02f78527a49
-1	129	685470564	CMakeFiles/alloc_examples.dir/allocs_examples.cpp.obj	29679bd980fe4095
-129	873	685470565	alloc_examples.lib	bafd3bf0c99cf01c
-1	3485	691105597	CMakeFiles/cmake_nop_clang_alloclist.dir/cmake_nop_clang_alloclist.cpp.obj	293a3e3cb86cfc01
-3493	5195	691105598	cmake_nop_clang_alloclist.exe	64b1c02f78527a49
-1	3693	691105724	CMakeFiles/cmake_nop_clang_alloclist.dir/cmake_nop_clang_alloclist.cpp.obj	293a3e3cb86cfc01
-3701	5067	691105724	cmake_nop_clang_alloclist.exe	64b1c02f78527a49

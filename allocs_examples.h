@@ -1,3 +1,22 @@
+
+
+// Copyright (C) 2025 cmfdez
+// 
+// This file is part of cmake_nop_clang_alloclist_2022.
+// 
+// cmake_nop_clang_alloclist_2022 is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+// 
+// cmake_nop_clang_alloclist_2022 is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+// 
+// You should have received a copy of the GNU General Public License
+// along with cmake_nop_clang_alloclist_2022.  If not, see <https://www.gnu.org/licenses/>.
+
 #include <cstdint>
 #include <vector>
 #include <memory>
@@ -934,9 +953,9 @@ namespace memory {
 	public: 
 		
 		using arena_allocator_type = MemArenaAllocator;
-		// el node_size es basicamente el tamaño del tipo que tenemos que allocate
+		// el node_size es basicamente el tamaï¿½o del tipo que tenemos que allocate
 		// block size es  la region que allocate en la area, es pasado a la arena
-		// que allocated el este tammaño  
+		// que allocated el este tammaï¿½o  
 		mem_pool(std::size_t block_size, std::size_t node_size) :_node_size(node_size), _block_size(block_size) , _list(List()), _mem_arena(block_size, node_size){
 			bool isali = memory::align::is_alignment(_node_size);
 			if(!isali){
@@ -1036,7 +1055,7 @@ namespace memory {
 			allocate.deallocate_node(ptr);
 		}
 		/**
-		* alloca n nodes . el tamaño de cada node es dado en 
+		* alloca n nodes . el tamaï¿½o de cada node es dado en 
 		* el constructor
 		* 
 		*/
@@ -1106,7 +1125,7 @@ namespace memory {
 					allocate.deallocate(reinterpret_cast<T*>(ptr));
 			}
 			/**
-			* alloca n nodes . el tamaño de cada node es dado en
+			* alloca n nodes . el tamaï¿½o de cada node es dado en
 			* el constructor
 			*
 			*/
@@ -1430,10 +1449,10 @@ namespace memory {
 	};
 	/*
 	block area es la region entera que mem arena gestiona. Cuando mem arena esta region el liberada
-	block size es el tamaño de cada node que el allocated en la stack
-	que ocurre cuando el arena no tiene mas local area ? pues o  bien crear una nueva region y añadirla a la antigua
+	block size es el tamaï¿½o de cada node que el allocated en la stack
+	que ocurre cuando el arena no tiene mas local area ? pues o  bien crear una nueva region y aï¿½adirla a la antigua
 	o bien crear un out memorry exception
-	TODO: tengo que añadir un cache? CacheLine{ptr, node_size},  si hay un deallocated node puedo usar ese trozo para obtener esa memroia meterla en el cache
+	TODO: tengo que aï¿½adir un cache? CacheLine{ptr, node_size},  si hay un deallocated node puedo usar ese trozo para obtener esa memroia meterla en el cache
 	*/
 	template<class Cache, typename  = std::void_t<>>
 	struct has_cache : std::false_type {};
@@ -1625,7 +1644,7 @@ namespace memory {
 		// y deallocated el block usando el get_allocator().deallocated_block();;
 		 
 			/*2. despues tengo que hacer eeste get_allocator_block().deallocate_block() 
-				2.1 tengo que añadir el fallback en la el mem arena 
+				2.1 tengo que aï¿½adir el fallback en la el mem arena 
 				3.tengo que probar el owner,*/
 		void deallocate_block() {
 			auto block = _stack.top();
@@ -1786,10 +1805,10 @@ namespace memory {
 				// mem area de la arena debe ser grande.
 				// el bloque tb.
 				// el allocator que tiene allocate  al principio el sizeTotal , la region.
-				// esta es devida en trozos que son asignados a la stack. la stack retorn trozos de tamño node_size
+				// esta es devida en trozos que son asignados a la stack. la stack retorn trozos de tamï¿½o node_size
 				// el mem pool usa el mem_arena. el pool debe dar al principio  mem area region al arena.
 				// cuando se pida mem al pool este le pedira un blocque a la arena. 
-				// lo añade a la mem_pool._list que lo gestiona en nodos dandoselo 
+				// lo aï¿½ade a la mem_pool._list que lo gestiona en nodos dandoselo 
 
 				std::size_t sizeTotal = 3_KiB;
 				std::size_t node_size = 3_KiB;
